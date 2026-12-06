@@ -1,5 +1,5 @@
 # Install Simple Scalable Loki Promtail Grafana stack in KIND cluster
-<img src="https://github.com/naren4b/nks/assets/3488520/9a4b40fb-2a31-4d30-9cfc-8ad4045c5786"  width="50%" height="60%">
+<img src="https://github.com/naren4b/blogs/assets/3488520/9a4b40fb-2a31-4d30-9cfc-8ad4045c5786"  width="50%" height="60%">
 
 <p>Loki’s simple scalable deployment mode separates execution paths into read, write, and backend targets. These targets can be scaled independently, letting you customize your Loki deployment to meet your business needs for log ingestion and log query so that your infrastructure costs better match how you use Loki. </p>
 
@@ -13,7 +13,7 @@ The simple scalable deployment mode requires a reverse proxy to be deployed in f
 
 #### Have a KIND cluster
 
-ref: [mykindk8scluster](https://naren4b.github.io/nks/mykindk8scluster.html) or [Demo Environment](https://killercoda.com/killer-shell-ckad/scenario/playground)
+ref: [mykindk8scluster](https://naren4b.github.io/blogs/mykindk8scluster.html) or [Demo Environment](https://killercoda.com/killer-shell-ckad/scenario/playground)
 
 #### Install Loki
 
@@ -70,15 +70,15 @@ kubectl port-forward svc/grafana 3000:3000 --address 0.0.0.0
 #data-source: http://loki-gateway
 #ref: https://github.com/grafana/loki/issues/9756#issuecomment-1918895042
 ```
-![image](https://github.com/naren4b/nks/assets/3488520/7dba1dda-4707-4166-bdd1-b0e1e9ae0bdf)
+![image](https://github.com/naren4b/blogs/assets/3488520/7dba1dda-4707-4166-bdd1-b0e1e9ae0bdf)
 
 
 #### [Add Loki data source ]
 
-![image](https://github.com/naren4b/nks/assets/3488520/d1c20e4e-586d-4365-bbfb-c050fb7d9c5d)
+![image](https://github.com/naren4b/blogs/assets/3488520/d1c20e4e-586d-4365-bbfb-c050fb7d9c5d)
 _url: http://loki:3100_
 Visit http://localhost:3000/connections/datasources/loki
-![image](https://github.com/naren4b/nks/assets/3488520/07b33577-1e3e-47ab-a02a-78eebb558acb)
+![image](https://github.com/naren4b/blogs/assets/3488520/07b33577-1e3e-47ab-a02a-78eebb558acb)
 
 Visit http://localhost:3000/dashboard/new?orgId=1
 

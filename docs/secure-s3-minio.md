@@ -55,7 +55,7 @@ mc cp demo.txt myminio/demo-bucket
 mc ls myminio/demo-bucket
 ```
 
-![image](https://github.com/naren4b/nks/assets/3488520/c031d629-1139-4beb-9247-987b5c685547)
+![image](https://github.com/naren4b/blogs/assets/3488520/c031d629-1139-4beb-9247-987b5c685547)
 
 ## Access the bucket via s3cmd client
 

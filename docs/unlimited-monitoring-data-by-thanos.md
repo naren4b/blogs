@@ -1,6 +1,6 @@
 # Setting up Thanos for long term storage of prometheus metrics 
 
-![thanos](https://github.com/naren4b/nks/assets/3488520/b0b78241-2e7c-4558-9c74-9a5a9b92b0ad)
+![thanos](https://github.com/naren4b/blogs/assets/3488520/b0b78241-2e7c-4558-9c74-9a5a9b92b0ad)
 
 # Generate 1 yr of test data 
 ```bash

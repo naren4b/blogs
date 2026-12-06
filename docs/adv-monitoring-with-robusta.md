@@ -63,7 +63,7 @@ helm upgrade --install prometheus prometheus-community/kube-prometheus-stack -f 
 
 ```
 
-[more](https://naren4b.github.io/nks/docs/prometheus_pushgateway.html#installing-prometheus--prometheus-operator)
+[more](https://naren4b.github.io/blogs/docs/prometheus_pushgateway.html#installing-prometheus--prometheus-operator)
 
 #### Setup the Sink
 

@@ -3,7 +3,7 @@
 This repository publishes **Naren Cloud Architecture Lab**, a static MkDocs Material site of hands-on cloud and platform engineering guides by Narendranath Panda.
 
 - Live site: https://blog.npanda.online/
-- GitHub: https://github.com/naren4b/nks
+- GitHub: https://github.com/naren4b/blogs
 - Human publishing workflow: `PUBLISHING.md`
 
 This is documentation, not an application. There is no app server, database, or unit-test suite.
@@ -80,7 +80,7 @@ Also check headings, tables, code highlighting, image paths from the rendered pa
 
 ## Git and Pull Requests
 
-This project lives on GitHub (`naren4b/nks`), not GitLab.
+This project lives on GitHub (`naren4b/blogs`), not GitLab.
 
 - Branch from latest `main` as `docs/<article-topic>`.
 - Commit with a short imperative subject describing the content affected, for example `Add Harbor MCP entry to documentation index`.

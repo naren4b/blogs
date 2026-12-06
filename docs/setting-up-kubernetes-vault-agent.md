@@ -1,6 +1,6 @@
 # Secrets Injection Using Vault Agent Into Kubernetes Pods via Vault Agent Side Containers
 
-![image](https://github.com/naren4b/nks/assets/3488520/9353da4b-a21d-467d-831a-f0a9ebd612c2)
+![image](https://github.com/naren4b/blogs/assets/3488520/9353da4b-a21d-467d-831a-f0a9ebd612c2)
 
 **Vault Agent** : Vault Agent is a client daemon more you can find here : [What is Vault Agent?](https://developer.hashicorp.com/vault/docs/agent-and-proxy/agent)
 

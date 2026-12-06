@@ -105,7 +105,7 @@ Follow [the publishing guide][publishing] on a branch from current `main`:
 The direct route needs no LinkedIn package or `publish.json`. Add homepage
 or repository README links only when the article is selected as featured work.
 
-[publishing]: https://github.com/naren4b/nks/blob/main/PUBLISHING.md
+[publishing]: https://github.com/naren4b/blogs/blob/main/PUBLISHING.md
 
 ## Chronological Discovery
 

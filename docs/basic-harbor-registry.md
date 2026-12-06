@@ -1,5 +1,5 @@
 # Setting up Basic Harbor Registry in a Kubernetes Cluster 
-![harbor](https://github.com/naren4b/nks/assets/3488520/b01ad8c0-c649-45d1-938c-6abc44760af1)
+![harbor](https://github.com/naren4b/blogs/assets/3488520/b01ad8c0-c649-45d1-938c-6abc44760af1)
 
 ### Let's have kubernetes cluster
 ```bash

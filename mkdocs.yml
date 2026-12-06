@@ -2,8 +2,8 @@ site_name: Naren Cloud Architecture Lab
 site_description: Practical AWS, Kubernetes, platform engineering, GitOps, observability, DevSecOps, and AI automation guides.
 site_author: Narendranath Panda
 site_url: https://blog.npanda.online/
-repo_name: naren4b/nks
-repo_url: https://github.com/naren4b/nks
+repo_name: naren4b/blogs
+repo_url: https://github.com/naren4b/blogs
 
 nav:
   - Home: index.md

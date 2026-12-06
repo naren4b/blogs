@@ -1,6 +1,6 @@
 # Setting up Monitoring Stack in a Node (Docker Container):
 
-![monitoring-stack](https://github.com/naren4b/nks/assets/3488520/29d46422-4466-4af4-8621-218ca18ff224)
+![monitoring-stack](https://github.com/naren4b/blogs/assets/3488520/29d46422-4466-4af4-8621-218ca18ff224)
 
 
 ### AlertManager Setup | run-alertmanager.sh
@@ -266,7 +266,7 @@ docker ps | grep $name | awk '{print $1}' | xargs docker rm -f
 
 ```
 
-![image](https://github.com/naren4b/nks/assets/3488520/42d31709-ef8b-4289-b9d3-7eaef8775f63)
+![image](https://github.com/naren4b/blogs/assets/3488520/42d31709-ef8b-4289-b9d3-7eaef8775f63)
 
 ### Ref:
 

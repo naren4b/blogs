@@ -1,6 +1,6 @@
 # Kubernetes Resource Management
 
-![image](https://github.com/naren4b/nks/assets/3488520/569a3368-f664-49d3-a5d1-02c72086a5e7)
+![image](https://github.com/naren4b/blogs/assets/3488520/569a3368-f664-49d3-a5d1-02c72086a5e7)
 
 ## Resource Management for Pods and Containers
 
@@ -12,7 +12,7 @@ When you specify the resource request for containers in a Pod, the kube-sched
 
 When you specify a resource limit for a container, the kubelet enforces those limits so that the running container is not allowed to use more of that resource than the limit you set.
 
-<img src="https://github.com/naren4b/nks/assets/3488520/32523112-a55c-4abe-b280-afa2c7eb579f" alt="drawing" width="300"/>
+<img src="https://github.com/naren4b/blogs/assets/3488520/32523112-a55c-4abe-b280-afa2c7eb579f" alt="drawing" width="300"/>
 
 ### Notes:
 
@@ -32,7 +32,7 @@ If the node where a Pod is running has enough resources available, it is possibl
 
 ## Kubernetes checks the request(unallocated<ask) while scheduling
 
-![image](https://github.com/naren4b/nks/assets/3488520/569a3368-f664-49d3-a5d1-02c72086a5e7)
+![image](https://github.com/naren4b/blogs/assets/3488520/569a3368-f664-49d3-a5d1-02c72086a5e7)
 
 ## Over committed state
 
@@ -40,7 +40,7 @@ Limit for a pod can be set to any value(6Gi+6Gi) , but should not sum of total i
 If actual consumption increases( 3+6=9Gi) which is more than node limit (8Gi) One of the pod /container will be killed
 This is an Over committed state
 
-![image](https://github.com/naren4b/nks/assets/3488520/56db6246-084a-4026-af49-a17de3df2670)
+![image](https://github.com/naren4b/blogs/assets/3488520/56db6246-084a-4026-af49-a17de3df2670)
 
 ## Quality of Service(QoS)
 

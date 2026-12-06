@@ -1,12 +1,12 @@
 # Install Single Binary Loki Promtail Grafana stack in KIND cluster
 
-![loki](https://github.com/naren4b/nks/assets/3488520/fa0674db-f45c-43da-98a1-2ca77c24d345)
+![loki](https://github.com/naren4b/blogs/assets/3488520/fa0674db-f45c-43da-98a1-2ca77c24d345)
 
 In this blog post, we explore a quick and efficient way to set up a basic Loki-Promtail-Grafana stack in a KIND (Kubernetes in Docker) cluster. The tutorial provides a step-by-step guide, ensuring a seamless installation process. By leveraging these open-source tools, users can enhance their log monitoring and visualization capabilities within a Kubernetes environment. The simplicity of KIND makes it an ideal platform for testing and development, allowing users to easily deploy and manage the Loki logging system, Promtail agent, and Grafana dashboard for effective log analysis. Dive into the details and streamline your Kubernetes log management with this concise guide.
 
 #### Have a KIND cluster
 
-ref: [mykindk8scluster](https://naren4b.github.io/nks/mykindk8scluster.html) or [Demo Environment](https://killercoda.com/killer-shell-ckad/scenario/playground)
+ref: [mykindk8scluster](https://naren4b.github.io/blogs/mykindk8scluster.html) or [Demo Environment](https://killercoda.com/killer-shell-ckad/scenario/playground)
 
 #### Install Loki
 
@@ -193,7 +193,7 @@ kubectl  -n monitoring port-forward svc/grafana 3000:80 --address 0.0.0.0 &
 
 #### [Add Loki data source ]
 
-![image](https://github.com/naren4b/nks/assets/3488520/d1c20e4e-586d-4365-bbfb-c050fb7d9c5d)
+![image](https://github.com/naren4b/blogs/assets/3488520/d1c20e4e-586d-4365-bbfb-c050fb7d9c5d)
 
 ```
 URL: http://loki:3100
@@ -216,7 +216,7 @@ https://grafana.com/grafana/dashboards/15141-kubernetes-service-logs/
 
 ```
 
-![image-1](https://github.com/naren4b/nks/assets/3488520/818cff38-598f-4e3b-b8da-4f1ecc254b63)
+![image-1](https://github.com/naren4b/blogs/assets/3488520/818cff38-598f-4e3b-b8da-4f1ecc254b63)
 
 Visit http://localhost:3000/dashboard/new?orgId=1
 

@@ -1,9 +1,9 @@
 # Interacting with Strimzi Kafka cluster through Kafka Bridge(2/n)
-![image](https://github.com/naren4b/nks/assets/3488520/fa8a559d-b85e-4ce4-947e-133ccd1c7dda)
-![image](https://github.com/naren4b/nks/assets/3488520/00bde3f5-d946-41fb-abf8-8f9d8f91fdfd)
+![image](https://github.com/naren4b/blogs/assets/3488520/fa8a559d-b85e-4ce4-947e-133ccd1c7dda)
+![image](https://github.com/naren4b/blogs/assets/3488520/00bde3f5-d946-41fb-abf8-8f9d8f91fdfd)
 
 
-Continuing from : (Deploying Basic Kafka cluster with the help of Strimzi operators (1/n))[https://naren4b.github.io/nks/docs/kafka-setup.html ]
+Continuing from : (Deploying Basic Kafka cluster with the help of Strimzi operators (1/n))[https://naren4b.github.io/blogs/docs/kafka-setup.html ]
 
 ### Deploy a Kafka Topic (topic name: my-topic)
 ```bash
@@ -61,8 +61,8 @@ let's post messages to our topic : 'my-topic'
 }'
 ```
 
-![image](https://github.com/naren4b/nks/assets/3488520/b6b2fe5c-2886-4ae6-b849-c14d7ae0ec19)
-![image](https://github.com/naren4b/nks/assets/3488520/0ac979cc-8640-4fe1-9649-1fa708c7e923)
+![image](https://github.com/naren4b/blogs/assets/3488520/b6b2fe5c-2886-4ae6-b849-c14d7ae0ec19)
+![image](https://github.com/naren4b/blogs/assets/3488520/0ac979cc-8640-4fe1-9649-1fa708c7e923)
 
 ref: https://strimzi.io/docs/bridge/latest/#proc-producing-messages-from-bridge-topics-partitions-bridge
 
