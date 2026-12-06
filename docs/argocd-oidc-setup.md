@@ -1,6 +1,6 @@
 # Setting up ArgoCD with OIDC login in development environment (insecure )
 
-![misc-argocd-oidc](https://github.com/naren4b/nks/assets/3488520/b01d2c3b-19d6-44fe-b8d8-b044d86e2000)
+![misc-argocd-oidc](https://github.com/naren4b/blogs/assets/3488520/b01d2c3b-19d6-44fe-b8d8-b044d86e2000)
 
 This functionality is clearly explained in the ArgoCD documentation, but there are still a few aspects that have been overlooked, potentially causing issues when applied in a development environment. For someone who is new or inexperienced, resolving these matters might prove to be a challenging task.
 
@@ -18,7 +18,7 @@ url=argocd.example.naren4biz.in
 
 ### Install argocd in your cluster
 
-ref: [Setting up ArgoCD in k8s cluster with local User & RBAC](https://naren4b.github.io/nks/argocd-rbac.html)
+ref: [Setting up ArgoCD in k8s cluster with local User & RBAC](https://naren4b.github.io/blogs/argocd-rbac.html)
 
 ### Update the argocd config
 
@@ -78,4 +78,4 @@ kubectl patch cm -n argocd argocd-rbac-cm --patch-file argocd-rbac-cm-patch.yaml
 #argocd #OIDC #k8s #local #rookie #learning #weekend #beginners #secrets #devopsengineer #devops #sre #cicd #gitops
 
 _[1]Collect configuration from Azure App_
-![image](https://github.com/naren4b/nks/assets/3488520/e0c06390-2d68-4322-a2a4-1f41f985c02a)
+![image](https://github.com/naren4b/blogs/assets/3488520/e0c06390-2d68-4322-a2a4-1f41f985c02a)

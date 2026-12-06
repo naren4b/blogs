@@ -3,7 +3,7 @@
 In this guide, I'll walk you through the essential steps for configuring user access to your Kubernetes cluster. Whether you're managing a single-node cluster or a multi-cluster environment, ensuring secure and fine-grained access for your team members is crucial. We'll cover everything from creating user accounts and generating client certificates to setting RBAC (Role-Based Access Control) policies and implementing authentication mechanisms. By the end of this tutorial, you'll be able to grant and manage user access, enhancing the security and productivity of your Kubernetes deployments.
 #csr #k8s #openssl #user #kubernetes #rbac
 
-[![Watch the video](https://github.com/naren4b/nks/assets/3488520/80a608b7-0c85-4a24-b6ac-97fca764b354)](https://youtu.be/0wxgmuGu0hk)
+[![Watch the video](https://github.com/naren4b/blogs/assets/3488520/80a608b7-0c85-4a24-b6ac-97fca764b354)](https://youtu.be/0wxgmuGu0hk)
 
 ```bash
 username="${1:-my-user}"
@@ -57,7 +57,7 @@ EOF
 
 # Check all files are available
 
-![image](https://github.com/naren4b/nks/assets/3488520/189fc3e4-76a3-413f-85ec-9076e8a56833)
+![image](https://github.com/naren4b/blogs/assets/3488520/189fc3e4-76a3-413f-85ec-9076e8a56833)
 
 # Approve the CSR
 
@@ -125,7 +125,7 @@ echo delete pod -- $(kubectl auth can-i delete pod --as ${username})
 ls -lrt
 ```
 
-![image](https://github.com/naren4b/nks/assets/3488520/dde1b35c-c89f-403a-810b-9543a8189dca)
+![image](https://github.com/naren4b/blogs/assets/3488520/dde1b35c-c89f-403a-810b-9543a8189dca)
 
 ref:
 

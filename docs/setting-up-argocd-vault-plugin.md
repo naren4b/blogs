@@ -1,5 +1,5 @@
 # Securing Kubernetes Secrets with Argocd-vault-plugin
-![image](https://github.com/naren4b/nks/assets/3488520/2c71e8b7-5502-46db-8428-7e9ac0aa7d59)
+![image](https://github.com/naren4b/blogs/assets/3488520/2c71e8b7-5502-46db-8428-7e9ac0aa7d59)
 
 Managing secrets securely within Kubernetes clusters can be challenging, especially when following GitOps practices with tools like Argo CD. In this guide, we'll explore how to leverage the Argocd-vault-plugin to streamline secret management within Kubernetes clusters using Vault.
 
@@ -110,19 +110,19 @@ kubectl get pod -n argocd | awk '{print $1}' | xargs kubectl delete pod -n argoc
 # add the argocd-vault-plugin-helm
 kubectl apply -f https://raw.githubusercontent.com/naren4b/demo-app/main/others/demo-argocd-application.yaml
 ```
-![image](https://github.com/naren4b/nks/assets/3488520/c79e1304-1b2e-4bf6-be83-48b789c8d06b)
+![image](https://github.com/naren4b/blogs/assets/3488520/c79e1304-1b2e-4bf6-be83-48b789c8d06b)
 
 
-![image](https://github.com/naren4b/nks/assets/3488520/97ca08db-c12b-4829-ae06-253499e7e342)
+![image](https://github.com/naren4b/blogs/assets/3488520/97ca08db-c12b-4829-ae06-253499e7e342)
 
-![image](https://github.com/naren4b/nks/assets/3488520/b1bb357d-5be7-4b29-9137-04fccf264149)
+![image](https://github.com/naren4b/blogs/assets/3488520/b1bb357d-5be7-4b29-9137-04fccf264149)
 
 
 ## Check the secret value
 ```bash
 kubectl get secret mysecret -o jsonpath="{.data.password}" | base64 -d 
 ```
-![image](https://github.com/naren4b/nks/assets/3488520/efa5506c-14e3-4b60-bded-a55f3cd5e285)
+![image](https://github.com/naren4b/blogs/assets/3488520/efa5506c-14e3-4b60-bded-a55f3cd5e285)
 
 
 

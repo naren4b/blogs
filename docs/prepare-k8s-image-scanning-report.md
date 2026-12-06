@@ -1,5 +1,5 @@
 # Check all running images's vulnerability & size running in k8s cluster
-![image](https://github.com/naren4b/nks/assets/3488520/df32215b-9252-4d49-91b5-40b9d3729129)
+![image](https://github.com/naren4b/blogs/assets/3488520/df32215b-9252-4d49-91b5-40b9d3729129)
 
 ### Collect the list of images 
 ```bash
@@ -183,6 +183,6 @@ fi
 - [Setting up Monitoring Stack in a Node (docker container)](setup-monitoring-stack.md)
   - Node-exporter: http://localhost:9100/metrics
   - Prometheus   : http://localhost:9090/graph?g0.expr=my_image_info&g0.tab=1&g0.stacked=0&g0.show_exemplars=0&g0.range_input=1h
-  - Grafana      : https://github.com/naren4b/nks/tree/main/apps/image-scanner 
+  - Grafana      : https://github.com/naren4b/blogs/tree/main/apps/image-scanner
 
 

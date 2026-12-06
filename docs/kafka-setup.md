@@ -1,5 +1,5 @@
 # Deploying Basic Kafka cluster with the help of Strimzi operators (1/n)
-![my-kafka-basic](https://github.com/naren4b/nks/assets/3488520/fa8a559d-b85e-4ce4-947e-133ccd1c7dda)
+![my-kafka-basic](https://github.com/naren4b/blogs/assets/3488520/fa8a559d-b85e-4ce4-947e-133ccd1c7dda)
 
 # Apache ZooKeeper
 Apache ZooKeeper is a core dependency for Kafka as it provides a cluster coordination service, storing and tracking the status of brokers and consumers. ZooKeeper is also used for controller election.

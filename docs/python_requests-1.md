@@ -1,4 +1,4 @@
-![misc-python-rest-1](https://github.com/naren4b/nks/assets/3488520/87fdbebf-962b-437a-a839-20bd4652e831)
+![misc-python-rest-1](https://github.com/naren4b/blogs/assets/3488520/87fdbebf-962b-437a-a839-20bd4652e831)
 
 # Extract, transform, and load (ETL) of the data using python(1/n)
 
@@ -128,9 +128,9 @@ if __name__ == "__main__":
 
 Create the access token : Go this site and get an access token [https://github.com/settings/tokens](https://github.com/settings/tokens)
 click on generate token
-![image](https://github.com/naren4b/nks/assets/3488520/4b93a4dc-9060-464e-b3d0-ead796f3a69e)
-![image](https://github.com/naren4b/nks/assets/3488520/4abfbd89-d966-4110-8496-ab525335dac5)
-![image](https://github.com/naren4b/nks/assets/3488520/83ed34ef-6924-4b32-b449-223da5c2293a)
+![image](https://github.com/naren4b/blogs/assets/3488520/4b93a4dc-9060-464e-b3d0-ead796f3a69e)
+![image](https://github.com/naren4b/blogs/assets/3488520/4abfbd89-d966-4110-8496-ab525335dac5)
+![image](https://github.com/naren4b/blogs/assets/3488520/83ed34ef-6924-4b32-b449-223da5c2293a)
 
 ```python
 # python test_basic_authentication.py
