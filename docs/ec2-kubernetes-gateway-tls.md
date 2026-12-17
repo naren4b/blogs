@@ -2,13 +2,13 @@
 
 Published: 2026-12-17
 
-A Kubernetes Certificate can be ready while a browser still receives an old or untrusted certificate. To understand why, this lab connects the complete request path, from an AWS EC2 host to a Kubernetes workload, with the separate certificate issuance and trust path.
+Learn how to set up a working Kubernetes lab on AWS EC2, install Gateway API and N42 Gateway, deploy an application, and expose it over HTTPS with a browser-trusted Let's Encrypt certificate. This end-to-end learning guide connects infrastructure provisioning, traffic routing, certificate issuance and client validation.
 
 This is a single-node learning design. The examples are sanitized and should be validated in a disposable environment before use.
 
 ## Objective
 
-Learn how to expose an NGINX application with N42 Gateway, issue certificates with cert-manager, and verify what a client actually receives. Compare a local CA, a self-signed certificate, and a public CA using ACME HTTP-01.
+Build a disposable kind cluster, deploy NGINX, configure Gateway and HTTPRoute, then issue and validate a Let's Encrypt certificate with cert-manager. Compare local CA, self-signed and ACME certificates so that you understand the complete trust path from the Gateway to your browser.
 
 ## What You Will Build
 
