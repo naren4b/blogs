@@ -1,4 +1,5 @@
 # Day 0 · Automation, AI workflows and agents in incident response
+<img width="1672" height="941" alt="Automation_AI_workflow_AI_Agent" src="https://github.com/user-attachments/assets/4d588aac-1f10-481e-8c21-2f66a242569f" />
 
 Checkout CPU has stayed above 90% for five minutes. A deployment started ten minutes ago. Should the on-call engineer roll it back?
 
