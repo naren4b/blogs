@@ -25,6 +25,7 @@ nav:
       - Overview: security.md
   - AI:
       - Overview: ai-automation.md
+      - Autonomous Incident Management Day 0: incident-management-day-0.md
       - Confidential AI: nitro-enclave-model-attestation.md
   - Miscellaneous:
       - Overview: miscellaneous.md
