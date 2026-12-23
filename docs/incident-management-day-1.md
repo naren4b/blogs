@@ -13,8 +13,9 @@ In [Day 0](incident-management-day-0.md), I compared automation, an AI workflow 
 Trace one read-only investigation from a Kubernetes alert to an on-call handoff. The architecture is a proposal. The small Python exercise below tests one decision using simulated data. It makes no network calls and needs no cluster or model credentials.
 
 ## Architecture
+<img width="1106" height="864" alt="Architecture_of_an_AI_Agent-Inside_AI_Agent" src="https://github.com/user-attachments/assets/c7a91769-c5d8-44ff-b639-9bcc11db8f06" />
 
-![AI Agent Architecture. The goal enters the runtime, which exchanges information with the LLM, instructions, state and memory. Policies gate tool execution against the external environment. Observations return to the runtime before the final response.](./images/day-1-agent.svg)
+
 
 I put the **orchestrator** in the middle because it owns the investigation from one model call to the next. Follow the arrows starting at the top.
 
@@ -81,6 +82,9 @@ Now trace the missing-label case through the diagram. The executor returns the a
 Read-only access still exposes data. Limit the executor to approved queries, redact sensitive fields and treat log messages as untrusted input. Record the tool request, policy decision and evidence source. Set an investigation deadline so a missing label cannot trigger an endless search.
 
 The example assumes complete counts and comparable traffic. Retries, sampling or a canary serving a different customer group can distort the comparison. Even a clear difference in rates doesn’t establish causality.
+
+<img width="702" height="1121" alt="image" src="https://github.com/user-attachments/assets/3c793af4-a42d-4ad8-89a5-da625ee33298" />
+
 
 ## What I learned
 
