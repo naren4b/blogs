@@ -1,4 +1,9 @@
 # Build a private Harbor registry on Kubernetes with Amazon S3, and control where the image bytes flow
+
+Published: 2026-12-25
+
+When you pull a private image, does Harbor stream every layer or does Amazon S3 deliver it directly? Build a registry on one EC2 instance and test both paths from a second Docker host.
+
 <img width="1375" height="890" alt="ec2-kubernetes-harbor-s3" src="https://github.com/user-attachments/assets/6cefab48-1b87-4254-bbf9-21eb0455dfb8" />
 
 ## 1. Provision the infrastructure
@@ -134,7 +139,7 @@ unset ADMIN_PASSWORD
 
 ## 4. Install Harbor with Helm
 
-The [Harbor 101 component guide](https://github.com/naren4b/blogs/blob/main/docs/harbor-101.md) explains the architecture. For this first exercise, focus on three places where state lives.
+The [Harbor 101 component guide](harbor-101.md) explains the architecture. For this first exercise, focus on three places where state lives.
 
 - **PostgreSQL** holds Harbor metadata such as projects and memberships.
 - **Redis** supports caching and background jobs.
