@@ -23,6 +23,7 @@ nav:
       - 'GitHub URL Tricks: Review Smarter, Navigate Faster': github-url-tricks.md
   - Security:
       - Overview: security.md
+      - 'Harbor 101: What happens when you pull a container image?': harbor-101.md
   - AI:
       - Overview: ai-automation.md
       - Autonomous Incident Management Day 0: incident-management-day-0.md
